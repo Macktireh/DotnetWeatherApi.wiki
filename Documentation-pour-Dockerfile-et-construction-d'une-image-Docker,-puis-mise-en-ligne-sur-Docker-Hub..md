@@ -147,7 +147,7 @@ docker login
 Assurez-vous d'être dans le répertoire où se trouve votre Dockerfile et exécutez la commande suivante pour construire l'image Docker. Remplacez <USERNAME> par votre nom d'utilisateur Docker Hub.
 
 ```bash
-docker build -t macktireh/weatherapi:1.0 .
+docker build -t <USERNAME>/weatherapi:1.0 .
 ```
 
 Cette commande crée une image avec le tag `1.0`
@@ -165,7 +165,7 @@ Assurez-vous de voir votre nouvelle image dans la liste.
 Utilisez la commande `docker push` pour pousser votre image vers Docker Hub. Remplacez `<USERNAME>` par votre nom d'utilisateur Docker Hub et `<TAG>` par le tag que vous avez utilisé lors de la construction.
 
 ```bash
-docker push macktireh/weatherapi:1.0
+docker push <USERNAME>/weatherapi:1.0
 ```
 
 6. Vérifiez l'image sur Docker Hub :
